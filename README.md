@@ -2,10 +2,6 @@
 
 A production-ready, transactions management and reconciliation API repository
 
-[![PHP Version](https://img.shields.io/badge/PHP-8.3%2B-blue)](https://php.net)
-[![Laravel Version](https://img.shields.io/badge/Laravel-13.x-red)](https://laravel.com)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-
 ## Features
 
 - **Token Authentication** - Laravel Sanctum for mobile/SPA auth
